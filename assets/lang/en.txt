@@ -1,0 +1,63 @@
+Pagade
+Continue game
+Play vs computer
+Play with friends
+How to play
+Settings
+Language
+Game
+Mysuru Pagade
+Two stick dice. Pawns start on the board. No safe squares.
+Saada Aata
+Two stick dice. Doubles to start. Safe squares and extra throws.
+Pachisi
+Six cowrie shells. The big throw is 25.
+Chowka Bara
+Four cowrie shells on a 5×5 board.
+Players
+Computer level
+Easy
+Normal
+Hard
+Names
+Start game
+Starting a new game replaces your saved one.
+Red
+Green
+Black
+Yellow
+You
+Tap to throw
+Choose a pawn
+Choose a move
+No move
+Throw again
+Pawn cut!
+Pawn home!
+Doubles needed to start
+Three in a row. Turn lost
+Pair
+Winner: %s
+You win!
+Play again
+Home
+Back
+Done
+Sound
+Vibration
+Fast animations
+Move automatically when there is one choice
+Take all four pawns around the board and into the centre. The first to finish wins.
+Throw two stick dice marked 1, 3, 4 and 6. Move one pawn by the total, or two pawns by one dice each.
+Throw six cowrie shells. 6, 10 and 25 bring in a pawn or move one, and give another throw.
+Throw four cowrie shells. 4 and 8 give another throw, but three in a row lose the turn.
+Two of your pawns on one square make a pair (jodi). Only another pair can cut it. A pair moves together on doubles.
+Land on a rival pawn to cut it. It must start again.
+You must cut at least one pawn before you can go home. Until then your pawns go round again.
+You need the exact number to enter the centre.
+There are no safe squares and no extra throws. A cut pawn must come back before you move any other.
+You need doubles to start. Doubles give another throw.
+Pawns on crossed squares are safe.
+A cut gives another throw.
+In 2 vs 2, players facing each other are partners and never cut each other.
+Pagade is traditionally linked to the Mahabharata. Rules differ from place to place.

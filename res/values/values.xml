@@ -1,0 +1,10 @@
+<resources>
+    <string name="name">Pagade</string>
+    <color name="background">#2B0F12</color>
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:colorAccent">#F2B53A</item>
+    </style>
+</resources>
