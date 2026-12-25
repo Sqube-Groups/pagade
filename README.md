@@ -2,6 +2,10 @@
 
 An offline Android game of the traditional Indian cross-board race game. No ads, no accounts, no permissions, no internet access.
 
+## Install
+
+Download the APK from [Releases](https://github.com/Sqube-Groups/pagade/releases/latest), open it on an Android 8.0 or newer phone, and allow installing from that source when asked.
+
 ## Games
 
 | Game | Board | Thrown with |
@@ -39,3 +43,9 @@ The signing key is created in `~/.android/pagade-signing`. Keep it: updates must
 - `MainActivity`: all other screens
 - `assets/lang`: one line per text, in the order of `keys.txt`, checked by `test/check_lang.py`
 - `assets/fonts`: Baloo 2 family, SIL Open Font License (`OFL.txt`)
+
+## Credits
+
+Developed by [Sqube Groups](https://github.com/Sqube-Groups).
+
+Contributor: Shreenidhi H D ([@ShreenidhiHD](https://github.com/ShreenidhiHD))

@@ -216,9 +216,9 @@ public final class MainActivity extends Activity {
         int[][] places = {{3, 20, 20, 60}, {5, 12, 30, 47}, {2, 9, 9, 66}, {6, 14, 38, 55}};
         for (int i = 0; i < 4; i++) scene.pos[i] = places[i];
         board.sync(scene, new String[] {"", "", "", ""});
-        // Everything else on this page needs about 470dp of height.
+        // Everything else on this page needs about 530dp of height.
         int side = Math.min(getResources().getDisplayMetrics().widthPixels - dp(40),
-            getResources().getDisplayMetrics().heightPixels - dp(490));
+            getResources().getDisplayMetrics().heightPixels - dp(550));
         side = Math.max(dp(180), Math.min(side, dp(440)));
         LinearLayout.LayoutParams at = new LinearLayout.LayoutParams(side, side);
         at.setMargins(0, dp(6), 0, dp(20));
@@ -234,8 +234,19 @@ public final class MainActivity extends Activity {
         links.addView(link(Lang.NAMES[Lang.current], this::showLanguages), new LinearLayout.LayoutParams(0, dp(52), 1));
         links.addView(link(Lang.get("settings"), this::showSettings), new LinearLayout.LayoutParams(0, dp(52), 1));
         c.addView(links, Ui.wide(this, 10));
+        credits(c, String.format(Lang.get("developed_by"), "Sqube Groups"), String.format(Lang.get("contributor"), "Shreenidhi H D"));
         c.addView(Ui.space(this, 1));
         show(page(c), true);
+    }
+
+    /** Who made the game, shown at the bottom of the home page. */
+    private void credits(LinearLayout c, String developer, String contributor) {
+        TextView made = Ui.text(this, developer, 15, Ui.GOLD, true);
+        made.setGravity(Gravity.CENTER);
+        c.addView(made, Ui.wide(this, 8));
+        TextView by = Ui.text(this, contributor, 14, Ui.SOFT, false);
+        by.setGravity(Gravity.CENTER);
+        c.addView(by, Ui.wide(this, 0));
     }
 
     private TextView link(String label, Runnable action) {
@@ -243,7 +254,7 @@ public final class MainActivity extends Activity {
         t.setGravity(Gravity.CENTER);
         t.setPadding(dp(4), 0, dp(4), 0);
         Ui.fit(t, 9, 17);
-        t.setMaxLines(2);
+        t.setMaxLines(label.contains(" ") ? 2 : 1);
         Ui.click(t, action);
         return t;
     }

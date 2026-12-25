@@ -61,3 +61,5 @@ Pawns on crossed squares are safe.
 A cut gives another throw.
 In 2 vs 2, players facing each other are partners and never cut each other.
 Pagade is traditionally linked to the Mahabharata. Rules differ from place to place.
+Developed by %s
+Contributor: %s

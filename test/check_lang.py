@@ -10,7 +10,7 @@ for code, base in SCRIPT.items():
     assert len(lines) == len(keys), f"{code}: {len(lines)} lines, expected {len(keys)}"
     for key, line in zip(keys, lines):
         assert line.strip() == line and line, f"{code} {key}: empty or stray space"
-        assert line.count("%s") == (key == "winner"), f"{code} {key}: placeholder"
+        assert line.count("%s") == (key in ("winner", "developed_by", "contributor")), f"{code} {key}: placeholder"
         for ch in line:
             n = ord(ch)
             ok = n < 0x80 or ch in "×✕।\u200c\u200d" or (base and base <= n < base + 0x80)

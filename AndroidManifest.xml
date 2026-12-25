@@ -1,6 +1,6 @@
 <!-- No permissions are requested. Without INTERNET, Android itself blocks all network access. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="app.pagade.offline" android:versionCode="1" android:versionName="1.0">
+    package="app.pagade.offline" android:versionCode="2" android:versionName="1.1">
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
     <application android:label="@string/name" android:icon="@mipmap/icon" android:theme="@style/App"
         android:allowBackup="false" android:dataExtractionRules="@xml/no_backup"
