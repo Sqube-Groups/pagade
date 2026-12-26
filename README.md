@@ -1,6 +1,6 @@
 # Pagade
 
-An offline Android game of the traditional Indian cross-board race game. No ads, no accounts, no permissions, no internet access.
+An offline Android game of the traditional Indian cross-board race game. No ads, no accounts, and it works offline. Optional support payments go through Google Play. They unlock nothing except a small star on the home page.
 
 ## Install
 
@@ -31,15 +31,17 @@ The translations have not been reviewed by native speakers.
 
 ## Build
 
-    python3 build.py
+    ./gradlew assembleDebug
 
-Needs a JDK and the Android SDK (platform 35, build-tools 35.0.0). It runs the tests and writes `Pagade.apk`.
-The signing key is created in `~/.android/pagade-signing`. Keep it: updates must be signed with the same key. Never share it.
+Needs JDK 17, Python 3 and the Android SDK (platform 36, build-tools 36.0.0). `python3 release.py` runs the tests and checks, then writes the signed bundle for Google Play and an APK to `play-store/artifacts`. It never uploads anything.
+
+The signing key and its password stay outside the project, in `~/.android/pagade-signing`. Back them up and never share them: updates need the same key.
 
 ## Code
 
 - `Rules`, `Engine`, `Bot`: the games, without Android code, tested by `test/EngineTest.java`
 - `BoardView`, `ThrowView`, `GameScreen`: board, dice tray and turns
+- `Support`, `SupportScreen`: optional support payment through Google Play
 - `MainActivity`: all other screens
 - `assets/lang`: one line per text, in the order of `keys.txt`, checked by `test/check_lang.py`
 - `assets/fonts`: Baloo 2 family, SIL Open Font License (`OFL.txt`)

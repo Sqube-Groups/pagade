@@ -1,4 +1,4 @@
-package app.pagade.offline;
+package com.sqube.pagade;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -21,6 +21,8 @@ public final class EngineTest {
         for (Engine.Move m : e.moves()) if (m.token == token && m.dice == dice && (m.partner >= 0) == pair) return m;
         return null;
     }
+
+    @org.junit.Test public void everything() { main(new String[0]); }
 
     public static void main(String[] args) {
         List<Runnable> parts = new ArrayList<>();

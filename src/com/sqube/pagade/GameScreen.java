@@ -1,4 +1,4 @@
-package app.pagade.offline;
+package com.sqube.pagade;
 
 import android.content.Context;
 import android.os.Handler;
