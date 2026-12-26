@@ -1,4 +1,4 @@
-# Pagade 1.2: checklist
+# Pagade 1.2.1: checklist
 
 ## Done
 - [x] Target API 36

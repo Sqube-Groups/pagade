@@ -49,5 +49,3 @@ The signing key and its password stay outside the project, in `~/.android/pagade
 ## Credits
 
 Developed by [Sqube Groups](https://github.com/Sqube-Groups).
-
-Contributor: Shreenidhi H D ([@ShreenidhiHD](https://github.com/ShreenidhiHD))

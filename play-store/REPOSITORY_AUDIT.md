@@ -5,7 +5,7 @@
 | Item | Before | Now |
 |---|---|---|
 | Application ID | app.pagade.offline | com.sqube.pagade (your decision) |
-| Version | 1.1 (2) | 1.2 (3) |
+| Version | 1.1 (2) | 1.2.1 (4) |
 | Minimum / target / compile SDK | 26 / 35 / 35 | 26 / 36 / 36 |
 | Language | Java 17 | Java 17 |
 | Build | own Python script | Android Gradle Plugin 8.13.2, Gradle 8.14.3 |

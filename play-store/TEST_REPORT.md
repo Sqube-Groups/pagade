@@ -1,4 +1,4 @@
-# Pagade 1.2: test report
+# Pagade 1.2.1: test report
 
 26 December 2026. Only what was really run is marked PASS or FAIL.
 
@@ -40,3 +40,7 @@ Payments are left out of this version. The payment code is kept for later. With 
 - Play each of the four games once
 - Play 2 against 2
 - Use the app in your own language and read every page
+
+## Version 1.2.1
+
+Only the credits line on the home screen changed. Unit tests, lint, the language check and the release checks were run again and passed. Updated from 1.2 to 1.2.1 on the emulator, then opened the home, new game and settings screens in English and the home screen in Kannada without errors.

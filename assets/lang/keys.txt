@@ -62,7 +62,6 @@ r_cut_throw
 r_team
 r_history
 developed_by
-contributor
 support
 s_why
 s_same

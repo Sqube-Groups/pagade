@@ -1,4 +1,4 @@
-# Pagade 1.2: release readiness
+# Pagade 1.2.1: release readiness
 
 26 December 2026. **The app file is ready for internal testing. It is not ready for production.**
 

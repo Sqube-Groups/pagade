@@ -62,7 +62,6 @@ A cut gives another throw.
 In 2 vs 2, players facing each other are partners and never cut each other.
 Pagade is traditionally linked to the Mahabharata. Rules differ from place to place.
 Developed by %s
-Contributor: %s
 Support Sqube
 This game is free and has no ads. If you enjoy it, you can send Sqube a small one-time thank-you. It is your choice.
 You get a small star on the home page. Everything else is the same for everyone.

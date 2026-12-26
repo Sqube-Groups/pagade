@@ -1,4 +1,4 @@
-# Pagade 1.2
+# Pagade 1.2.1
 
 For the first Google Play release:
 
