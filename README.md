@@ -4,7 +4,7 @@ An offline Android game of the traditional Indian cross-board race game. No ads,
 
 ## Install
 
-Download the APK from [Releases](https://github.com/Sqube-Groups/pagade/releases/latest), open it on an Android 8.0 or newer phone, and allow installing from that source when asked.
+Download the APK from [Sqube apps](https://github.com/Sqube-Groups/apps), open it on an Android 8.0 or newer phone, and allow installing from that source when asked.
 
 ## Games
 
