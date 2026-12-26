@@ -27,7 +27,6 @@ Invite 15 to 20 people, so that you still have 12 if some leave. Use real people
 8. Play each of the four games once
 9. Play 2 against 2
 10. Use the app in your own language and read every page
-11. Open the support page. Licence testers can try a payment; it costs nothing.
 
 ## Feedback form
 

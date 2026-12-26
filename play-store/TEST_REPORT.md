@@ -4,15 +4,15 @@
 
 | Test | Result | Notes |
 |---|---|---|
-| Unit tests | PASS | all four games, computer players, saved game and Support tests |
+| Unit tests | PASS | all four games, computer players and saved game |
 | Lint (code check) | PASS | release.py |
 | Release bundle and APK build, signature, 16 KB alignment | PASS | release.py |
 | Language check | PASS | 82 texts in 11 languages |
 | Release APK opens and closes with Back | PASS | Android 16 emulator, 16 KB pages |
-| Settings, privacy policy, Support page | PASS | Android 16 emulator, 16 KB pages |
+| Settings and privacy policy | PASS | Android 16 emulator, 16 KB pages |
 | First start and language choice | PASS | Android 16 emulator, 16 KB pages |
 | Start a game against the computer | PASS | Mysuru Pagade |
-| Offline, 130% text, in Kannada, Malayalam and Tamil | PASS | settings and Support page |
+| Offline, 130% text, in Kannada, Malayalam and Tamil | PASS | settings |
 | Translations read by native speakers | NOT RUN | recommended |
 | Complete game by hand | NOT RUN | whole games are played in the unit tests |
 | Real phone | NOT RUN | this version was not installed on a phone |
@@ -26,23 +26,7 @@
 
 ## Payments
 
-| Case | Result | How |
-|---|---|---|
-| Successful payment | PASS | unit test with a pretend Google Play |
-| Cancelled | PASS | unit test with a pretend Google Play |
-| Waiting for the bank, then approved | PASS | unit test with a pretend Google Play |
-| Waiting, then declined | PASS | unit test with a pretend Google Play |
-| Failed | PASS | unit test with a pretend Google Play |
-| Same amount paid again | PASS | unit test with a pretend Google Play |
-| Network lost while finishing | PASS | unit test with a pretend Google Play |
-| App closed during payment | PASS | unit test with a pretend Google Play |
-| Same payment reported twice | PASS | unit test with a pretend Google Play |
-| Refunded before it was finished | PASS | unit test with a pretend Google Play |
-| Fake or foreign payment | PASS | unit test with a pretend Google Play |
-| Google Play missing, or no products | PASS | unit test with a pretend Google Play |
-| Support page without products | PASS | emulator |
-| Real test purchases of all four amounts | PENDING | needs products and a licence tester |
-| Refund after the payment was finished | PENDING | the badge stays, see SECURITY_AUDIT.md |
+Payments are left out of this version. The payment code is kept for later. With payments turned on, its 16 unit tests passed on 26 December 2026. No real payment was made.
 
 ## Still to do by people
 

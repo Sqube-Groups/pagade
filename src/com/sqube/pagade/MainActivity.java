@@ -520,7 +520,7 @@ public final class MainActivity extends Activity {
         b.addView(toggle(Lang.get("fast"), store.fast, v -> store.fast = v));
         b.addView(toggle(Lang.get("auto"), store.autoMove, v -> store.autoMove = v));
         if (table == null) { // these leave the page, so not in the middle of a game
-            b.addView(leave(Lang.get("support"), this::showSupport), Ui.wide(this, 10));
+            if (Support.ON) b.addView(leave(Lang.get("support"), this::showSupport), Ui.wide(this, 10));
             b.addView(leave(Lang.get("privacy"), this::showPrivacy), Ui.wide(this, 10));
         }
         open(Lang.get("settings"), b, Lang.get("done"));

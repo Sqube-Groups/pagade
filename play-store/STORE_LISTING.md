@@ -8,7 +8,7 @@
 
     Pagade, Pachisi and Chowka Bara offline, in 11 languages. No ads.
 
-**Full description** (875 of 4000)
+**Full description** (789 of 4000)
 
 ```
 The traditional Indian cross-board game, on your phone and without internet.
@@ -30,7 +30,7 @@ Kannada, English, Hindi, Telugu, Tamil, Malayalam, Marathi, Gujarati, Bengali, P
 The rules of each game are in the app. Rules differ from place to place, and yours may be a little different.
 
 FREE
-No ads, no account, no tracking. There is no money or betting in the game. All four games are free. If you enjoy them, you can make an optional one-time payment to support Sqube. It only adds a small star on the home page.
+No ads, no account, no tracking. There is no money or betting in the game. All four games are free, and the app asks for no permissions.
 ```
 
 | Field | Value |
@@ -44,7 +44,7 @@ No ads, no account, no tracking. There is no money or betting in the game. All f
 | Privacy policy | https://sqube.in/privacy/pagade/ |
 | Countries | start with India, then add others |
 | Language of the listing | English (India) |
-| Price | Free, with in-app purchases |
+| Price | Free |
 | External marketing | your choice |
 
 hello@sqube.in is on the Sqube website, but the domain had no mail server on 26 December 2026. Set up mail and send a test message first, or use another address.
